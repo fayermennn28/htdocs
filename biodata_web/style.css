@@ -1,0 +1,19 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.table thead th {
+  text-align: center;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.btn {
+  border-radius: 10px;
+}
